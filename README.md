@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PropertyPortal
 
 A full-stack property listing and land-plat search platform, built as a final internship project.
@@ -76,3 +77,6 @@ Runs on `http://localhost:5173`. API calls are proxied to the backend automatica
 - Multiple photos per property (currently one)
 - Admin analytics dashboard (views, inquiries)
 - Deployment to a cloud host (e.g. Render/Railway for backend, Vercel/Netlify for frontend, MongoDB Atlas for the database)
+=======
+# property-portal
+>>>>>>> d82e72ad75ac3d8e549567bbaa2e6ac6a9873dc7
