@@ -1,0 +1,9 @@
+{
+  "name": "propertyportal",
+  "private": true,
+  "scripts": {
+    "install": "npm --prefix relastic-backend install",
+    "start": "npm --prefix relastic-backend start",
+    "dev": "npm --prefix relastic-backend run dev"
+  }
+}

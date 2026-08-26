@@ -1,0 +1,43 @@
+/* Google Fonts: Fraunces (headings, slab-serif w/ deed/certificate character),
+   Plus Jakarta Sans (body), IBM Plex Mono (data: prices, coordinates, IDs).
+   CSS requires all @import statements to come before any other rule. */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,900&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+/* @theme is Tailwind v4's way of registering design tokens as CSS variables.
+   Once declared here, we can use them anywhere as classes like bg-indigo,
+   text-teal, font-display, etc. This is our single source of truth for the
+   visual identity we planned. */
+@theme {
+  --color-indigo: #1B1F3B;
+  --color-indigo-light: #2E3358;
+  --color-teal: #00B8A9;
+  --color-coral: #FF6B6B;
+  --color-amber: #FFC145;
+  --color-cream: #F7F7F2;
+  --color-charcoal: #2D2D34;
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-cream);
+  color: var(--color-charcoal);
+}
+
+/* Reusable "stamp" badge — our signature element, color-coded by property type */
+.stamp {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.6rem;
+  border-radius: 2px;
+  transform: rotate(-3deg);
+  display: inline-block;
+  border: 1.5px solid currentColor;
+}
